@@ -118,3 +118,14 @@
 .highlight-footnote{margin-top:14px;font-size:11px;line-height:1.6;color:#758394}
 @media(max-width:900px){.highlights-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.highlights-section{padding-top:66px}.highlights-grid{grid-template-columns:1fr;gap:11px}.highlight-card{min-height:0;padding:19px}.highlight-value{font-size:33px}.highlight-card p{font-size:13px}}
+
+
+/* Project Management & Delivery skills section */
+.pm-skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pm-skill-card{background:#fff;border:1px solid var(--line);padding:23px 22px;min-height:205px;transition:.22s}
+.pm-skill-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b8cbd8}
+.pm-skill-icon{width:37px;height:37px;border:1px solid #c8d7e1;border-radius:5px;color:var(--blue);display:grid;place-items:center;font-size:19px}
+.pm-skill-card h3{font:700 15px Manrope;margin:17px 0 8px}
+.pm-skill-card p{font-size:13px;color:var(--muted);line-height:1.8;margin:0}
+@media(max-width:900px){.pm-skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.pm-skills-grid{grid-template-columns:1fr;gap:11px}.pm-skill-card{min-height:0;padding:19px}.pm-skill-card p{font-size:14px}}
